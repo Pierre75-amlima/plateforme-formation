@@ -1,0 +1,167 @@
+@import '../Styles/Allcolors.css';
+
+body {
+    background-color: var(--white);
+    color: var(--dark-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    background: linear-gradient(135deg, var(--secondary-color), var(--white));
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: var(--white);
+    font-size: 1.1rem;
+}
+
+.choice-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.choice-card {
+    background: var(--beige-color);
+    border-radius: 10px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+    cursor: pointer;
+    border: 3px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.choice-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--medium-shadow);
+}
+
+.choice-card.active {
+    border-color: var(--secondary-color);
+    background-color: var(--light-blue-gray);
+}
+
+.choice-icon {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.choice-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.choice-description {
+    color: var(--gray-color);
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-primary1 {
+    background-color: var(--secondary-color);
+}
+
+.btn-primary1 a {
+    text-decoration: none;
+    color: var(--white);
+}
+
+.btn-primary1:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.btn-secondary2 {
+    background-color: var(--secondary-color);
+}
+
+.btn-secondary2 a {
+    text-decoration: none;
+    color: var(--white);
+}
+
+.btn-secondary2:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.action-buttons .btn {
+    margin: 0 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    color: var(--gray-color);
+    font-size: 0.9rem;
+}
+
+/* Animation */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .choice-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .action-buttons .btn {
+        margin: 10px 0;
+        width: 100%;
+        max-width: 300px;
+    }
+}

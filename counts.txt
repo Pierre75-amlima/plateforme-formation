@@ -1,0 +1,3 @@
+Pending: 7
+Approved: 4
+Rejected: 2

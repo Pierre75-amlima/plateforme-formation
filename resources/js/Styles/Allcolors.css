@@ -1,0 +1,48 @@
+:root {
+  --primary-color: #006633;
+  --primary-dark: #006633;
+  --primary-light: #e8f5e9;
+  --secondary-color: #103F69;
+  --dark-color: #333;
+  --light-color: #f8f9fa;
+  --gray-color: #7f8c8d;
+  --light-gray: #e9ecef;
+  --white: #fff;
+  --black: #000;
+  --beige-color: #E1E1D6;
+  --orange-color: #f39c12;
+  --dark-gray-color: #1D1D1B;
+  --border-gray: #ddd;
+  --off-white: #f9f9f9;
+  --light-border: #eaeaea;
+  --modal-overlay: rgba(0, 0, 0, 0.7);
+  --dark-gray-text: #555;
+  --modal-border: #eee;
+  --course-border: #f0f0f0;
+  --light-shadow: rgba(0, 0, 0, 0.05);
+  --medium-shadow: rgba(0, 0, 0, 0.15);
+  --dark-shadow: rgba(0, 0, 0, 0.2);
+  --white-overlay-light: rgba(255, 255, 255, 0.2);
+  --white-overlay-medium: rgba(255, 255, 255, 0.3);
+  --footer-bg: #222;
+  --footer-text: #aaa;
+  --footer-bottom-bg: #111;
+  --payment-icons: #777;
+  --auth-bg: #f5f7fa;
+  --error-color: red;
+  --light-blue-gray: #f8fafb;
+  --disabled-bg: #cccccc;
+  --disabled-text: #666666;
+  --success-color: green;
+  --accent-green: #4CAF50;
+  --dark-blue: #2c3e50;
+  --dark-overlay: rgba(0, 0, 0, 0.5);
+  --progress-blue: #3498db;
+  --progress-blue-hover: #2980b9;
+  --description-gray: #34495e;
+  --light-button-bg: #ecf0f1;
+  --light-button-hover: #bdc3c7;
+  --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}
+
